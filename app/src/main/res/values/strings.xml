@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TypeVault</string>
+    <string name="accessibility_service_label">TypeVault Local Capture</string>
+    <string name="accessibility_service_description">Monitors text typing in non-sensitive fields and clipboard copies strictly on-device. Password, PIN, and excluded app fields are never read or stored.</string>
+</resources>
