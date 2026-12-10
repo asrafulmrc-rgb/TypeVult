@@ -91,7 +91,7 @@ dependencies {
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
     implementation(libs.sqlcipher.android)
-    implementation(libs.androidx.sqlite-ktx)
+    implementation(libs.androidx.sqlite.ktx)
 
     // Security & Biometrics
     implementation(libs.androidx.security.crypto)
