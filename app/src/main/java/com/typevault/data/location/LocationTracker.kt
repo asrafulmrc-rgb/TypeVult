@@ -32,7 +32,7 @@ class LocationTracker @Inject constructor(
     @SuppressLint("MissingPermission")
     suspend fun getCurrentLocationWithLabel(): Triple<Double, Double, String?>? {
         if (!hasLocationPermission()) return null
-        val loc = suspendCancellableCoroutine { cont ->
+        val loc = suspendCancellableCoroutine<android.location.Location?> { cont ->
             val cts = CancellationTokenSource()
             cont.invokeOnCancellation { cts.cancel() }
             fusedClient.getCurrentLocation(Priority.PRIORITY_BALANCED_POWER_ACCURACY, cts.token)
