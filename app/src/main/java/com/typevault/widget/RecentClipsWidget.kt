@@ -111,8 +111,7 @@ class RecentClipsWidget : GlanceAppWidget() {
                             )
                     ) {
                         Text(
-                            text = clip.content.replace("
-", " ").take(48),
+                            text = clip.content.replace("\n", " ").take(48),
                             style = TextStyle(fontSize = 13.sp, color = GlanceTheme.colors.onSurface),
                             maxLines = 1
                         )
